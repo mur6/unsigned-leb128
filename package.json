@@ -1,0 +1,27 @@
+{
+  "name": "unsigned-leb128",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mur6/unsigned-leb128.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/mur6/unsigned-leb128/issues"
+  },
+  "homepage": "https://github.com/mur6/unsigned-leb128#readme",
+  "dependencies": {
+    "leb128": "^0.0.5"
+  },
+  "devDependencies": {
+    "webpack": "^5.39.1",
+    "webpack-cli": "^4.7.2"
+  }
+}
